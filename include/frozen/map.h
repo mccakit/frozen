@@ -31,7 +31,7 @@
 
 #include <iterator>
 #include <utility>
-
+#include <functional>
 namespace frozen {
 
 namespace impl {
